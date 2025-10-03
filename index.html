@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webcraft Solutions - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- HEADER -->
+    <header class="header-site">
+        <div class="container header-inner">
+
+            <div class="brand">
+                <img src="images/logo.png" class="logo" alt="logo Webcraft">
+            </div>
+
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Acceuil</a></li>
+                    <li><a href="#about">A propos</a></li>
+                    <li><a href="contact.html">Nous contacter</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<main id="main" class="site-main">
+    <!--Hero-->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+            <h1 id="hero-title" class="hero-title">BIENVENU CHEZ L'AGENCE DIGITAL WEBCRAFT!</h1>
+            <p class="hero-sub">Nous créons des expériences web sur mesure!</p>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+    <div class="container">
+        <h2 id="portfolio-title">Nos projets</h2>
+
+        <!-- FILTRES -->
+        <div class="filters" id="filters">
+            <strong><u>Filtrer par technologie :</u></strong>
+            <div id="techButtons" class="tech-buttons" role="toolbar" aria-label="Technologies"></div>
+            <button id="clearFilter" class="clear-btn" aria-label="Effacer le filtre">Tout</button>
+        </div>
+
+        <!-- LOADER -->
+        <div class="loader" id="loader" role="status" aria-live="polite" aria-hidden="true">
+            <div class="spinner" aria-hidden="true"></div>
+            <span class="loader-text">Chargement des projets...</span>
+        </div>
+
+        <!-- ERREUR CONTAINER -->
+        <div id="error" role="alert" aria-live="assertive" hidden></div>
+
+        <!-- GRID -->
+        <section id="projectsGrid" class="projects-grid" aria-live="polite" aria-relevant="additions">
+            <h2 class="visually-hidden">Projets Webcraft</h2>
+        </section>
+    </div> 
+</section> 
+
+
+    <!-- A PROPOS -->
+    <section id="about" class="about" aria-labelledby="about-title">
+        <div class="container">
+            <h2 id="about-title">A propos de Webcraft Solutions</h2>
+            <p>Agence spécialisée en développement frontend et desing d'interfaces. Plus de <strong>50 projets</strong> livrés.</p>
+        </div>
+    </section>
+</main>
+
+<!-- AFFICHAGE MODAL -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" data-action="close"></div>
+    <div class="modal-content" role="document">
+        <button class="modal-close" aria-label="Fermer la fenêtre" data-action="close">&times;</button>
+        <div id="modalBody" class="modal-body"></div>
+    </div>
+</div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; <span id="year"></span>Webcraft Solutions - Tous droit reservés</p>
+        <div class="socials">
+            <a href="#">Twitter</a>
+            <a href="#">Linkedin</a>
+            <a href="#">Github</a>
+        </div>
+    </div>
+  </footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
